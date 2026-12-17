@@ -1,0 +1,6 @@
+{
+  "name": "The Living Web",
+  "description": "An editorial exploration of how frontend engineering shapes website performance and the future of digital experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
